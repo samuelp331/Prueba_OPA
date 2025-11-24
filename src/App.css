@@ -170,15 +170,6 @@ button:active {
   color: #9fb0d2;
 }
 
-.pill {
-  display: inline-flex;
-  padding: 0.45rem 0.8rem;
-  border-radius: 999px;
-  background: #122044;
-  color: #cfe0ff;
-  font-weight: 600;
-}
-
 .result .solution {
   background: #0f1a30;
   border-radius: 12px;
