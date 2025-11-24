@@ -1,6 +1,8 @@
 # Optimizador de mochila (calorías vs peso)
 
-Aplicación en React + Vite que calcula la combinación óptima de elementos para excursiones: cumple un mínimo de calorías sin sobrepasar el peso máximo y devuelve la opción con menor peso posible.
+Aplicación realizada con Node.js, React + Vite que cumple con la solicitud de: 
+
+una serie de excursionitas desea crear un software que calcula la combinación óptima de elementos para escalar un risco que cumplen un mínimo de calorías sin sobrepasar el peso máximo y devuelve la opción con menor peso posible.
 
 ## Cómo usar
 
